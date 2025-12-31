@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/izaeasy/static/css/main.9d286544.css",
+    "main.js": "/izaeasy/static/js/main.fa6947ac.js",
+    "index.html": "/izaeasy/index.html",
+    "main.9d286544.css.map": "/izaeasy/static/css/main.9d286544.css.map",
+    "main.fa6947ac.js.map": "/izaeasy/static/js/main.fa6947ac.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9d286544.css",
+    "static/js/main.fa6947ac.js"
+  ]
+}
